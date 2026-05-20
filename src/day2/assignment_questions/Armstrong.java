@@ -1,0 +1,39 @@
+package javaDSA.src.day2.assignment_questions;
+
+import java.util.Scanner;
+
+public class Armstrong {
+    public static boolean solution(int num){
+        int temp = num;
+        int count = 0;
+        while (temp != 0){
+            count++;
+            temp = temp / 10;
+            
+        }
+        //calculate consicutive summ
+        temp = num;
+        double result = 0;
+        while(temp != 0){
+            int digit = temp % 10;
+            result = result + Math.pow(digit,count);
+            temp /= 10;
+        }
+        System.out.println(result + " " + num);
+        return result == num;
+    }
+    public static void main(String[] args) {
+    Scanner sc = new  Scanner(System.in);
+    int num = sc.nextInt();{
+     if (solution(num)) {
+        System.out.println("This is a armstrong");
+      } else{
+            System.out.println("Not a armstrong");
+        }
+        
+     }
+    }
+
+        }
+    
+    
